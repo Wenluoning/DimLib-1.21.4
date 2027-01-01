@@ -24,7 +24,7 @@ jobs:
           git clone https://github.com/iPortalTeam/DimLib.git src
           cd src
           git checkout 467e83b50a3aeaee31322369859ee7a6bf17bcf9
-          curl -sSL https://paste.rs/jdNCG -o /tmp/dimlib.patch
+          curl -sSL https://paste.rs/RL57h -o /tmp/dimlib.patch
           git apply --whitespace=nowarn /tmp/dimlib.patch
           chmod +x gradlew
 
@@ -53,3 +53,4 @@ jobs:
           git add -f build-fail.log
           git commit -m "build failure log" || true
           git push -f origin build-log
+hai zi a m
